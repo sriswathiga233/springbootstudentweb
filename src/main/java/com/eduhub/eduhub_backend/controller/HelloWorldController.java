@@ -18,8 +18,8 @@ public class HelloWorldController {
     }
 
     @GetMapping("/hello-world")
-    public String helloWorld() {
-        return "Hello World";
+    public String helloWorld(){
+        return "Hello-World";
     }
 
     @GetMapping("/env")
